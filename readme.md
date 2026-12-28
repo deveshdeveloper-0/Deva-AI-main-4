@@ -424,5 +424,5 @@ Engineered by a developer building a real-world JARVIS-style assistant.
 
 | Platform | Link |
 | --- | --- |
-| YouTube | [@FatihMakes](https://www.youtube.com/@deveshdeveloper-0) |
-| Instagram | [@fatihmakes](https://www.instagram.com/deveshdeveloper) |
+| YouTube | [@deveshdeveloper-0](https://www.youtube.com/@deveshdeveloper-0) |
+| Instagram | [@deveshdeveloper](https://www.instagram.com/deveshdeveloper) |
