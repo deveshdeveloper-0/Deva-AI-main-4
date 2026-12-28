@@ -1,7 +1,7 @@
-# ⚙️ MARK LIV (54)
+# ⚙️ Deva ai os (4)
 ### The Ultimate Cross-Platform Personal AI Assistant — By FatihMakes
 
-> 📺 **[Watch the full setup video on YouTube](https://www.youtube.com/@FatihMakes)**
+> 📺 **[Watch the full setup video on YouTube](https://www.youtube.com/@deveshdeveloper-0)**
 
 A real-time voice AI that can hear, see, speak, and control your computer — on any OS. Supports Windows, macOS, and Linux. Built on the Gemini Live API for native audio streaming, delivering zero subscriptions and total digital autonomy.
 
@@ -101,7 +101,7 @@ Open **Settings & Controls → CUSTOMISE ASSISTANT** to disable the intro, enabl
 
 ---
 
-## 🆕 What's New in Mark LIV
+## 🆕 What's New in Deva ai os (4)
 
 No hardcoded language, no GPU requirement, no new dependencies — identical on Windows, macOS and Linux.
 
@@ -424,5 +424,5 @@ Engineered by a developer building a real-world JARVIS-style assistant.
 
 | Platform | Link |
 | --- | --- |
-| YouTube | [@FatihMakes](https://www.youtube.com/@FatihMakes) |
-| Instagram | [@fatihmakes](https://www.instagram.com/fatihmakes) |
+| YouTube | [@FatihMakes](https://www.youtube.com/@deveshdeveloper-0) |
+| Instagram | [@fatihmakes](https://www.instagram.com/deveshdeveloper) |
